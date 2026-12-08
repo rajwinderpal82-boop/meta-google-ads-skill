@@ -1,0 +1,9 @@
+{
+  "name": "meta-google-ads",
+  "version": "0.1.0",
+  "description": "Plan, build, report on and improve Meta (Facebook/Instagram) and Google ads with Claude, with safe-spend guardrails.",
+  "author": { "name": "rajwinderpal82-boop" },
+  "repository": "https://github.com/rajwinderpal82-boop/meta-google-ads-skill",
+  "license": "MIT",
+  "keywords": ["ads", "meta-ads", "google-ads", "marketing", "skill"]
+}

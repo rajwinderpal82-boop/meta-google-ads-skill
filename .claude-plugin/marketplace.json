@@ -1,0 +1,12 @@
+{
+  "name": "meta-google-ads-skill",
+  "owner": { "name": "rajwinderpal82-boop" },
+  "plugins": [
+    {
+      "name": "meta-google-ads",
+      "source": "./",
+      "description": "Plan, build, report on and improve Meta and Google ads with Claude, with safe-spend guardrails.",
+      "version": "0.1.0"
+    }
+  ]
+}
