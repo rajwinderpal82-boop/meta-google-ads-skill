@@ -6,7 +6,7 @@
       "name": "meta-google-ads",
       "source": "./",
       "description": "Plan, build, report on and improve Meta and Google ads with Claude, with safe-spend guardrails.",
-      "version": "0.1.0"
+      "version": "0.2.0"
     }
   ]
 }
