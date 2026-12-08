@@ -81,7 +81,7 @@ Tell the person which mode you're in for each platform.
 
 ## 5. Google via a connector
 
-If a Google Ads tool exists: list accessible customer accounts, read campaigns, ad groups, keywords and metrics first, then follow the same build order as guided mode below, creating everything paused and using the summary card before any write. If a tool can't do a step, switch to guided mode for that step.
+If a Google Ads tool exists: list accessible customer accounts, read campaigns, ad groups, keywords and metrics first. Google's own Google Ads MCP server is read-only (tools like `list_accessible_customers`, `search` with GAQL, `get_resource_metadata`), so use it for reports and diagnosis, and use guided mode (section 6) for building or changing campaigns. If a connector can write, follow the same build order as guided mode, create everything paused and use the summary card before any write.
 
 ## 6. Guided mode (no connector)
 
